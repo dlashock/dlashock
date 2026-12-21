@@ -1,63 +1,57 @@
-# Hi there, I'm David 👋
+# David Lashock Jr.
 
-<p align="center">
-  <img src="https://api.boot.dev/v1/users/public/f24d6d43-c922-4f88-b74e-da44c4e74c5a/thumbnail" alt="Boot.dev Profile" />
-</p>
+**Systems administration, identity, and endpoint management**
 
-## 🚀 About Me
+I've worked in IT operations for 14+ years. I currently lead IT for a private school, where I own identity, endpoints, networking, and infrastructure projects. Earlier roles include sole on-site IT engineer for three data centers and senior escalation engineer at a managed service provider with 85+ client environments.
 
-I'm an IT professional with 14+ years of experience leading IT operations, systems administration, and identity/endpoint management. I currently lead the IT department for a private school, where I own everything from day-to-day support to infrastructure projects and process automation. I believe in continuous learning and enjoy building systems that solve real problems.
+At home I run 30+ containers on a Dell PowerEdge server, and I use my own Okta org for single sign-on to some of them.
 
-## 🛠️ Tech Stack & Skills
+## Certifications
 
-- **Languages:** Python, PowerShell, Go, JavaScript
-- **Identity & SaaS:** Google Workspace, Microsoft 365, Entra ID/Azure AD, SSO/MFA
-- **Endpoint & MDM:** SCCM/MECM, Microsoft Intune, Mosyle
-- **Infrastructure:** Docker, Prometheus/Grafana, Linux, Unraid, Home Lab Infrastructure
-- **Focus Areas:** IT systems administration, automation, identity and access management
+- [Okta Certified Professional](https://www.credly.com/badges/163af78c-9755-4fcc-b3dd-3426328f4218) (2026)
+- Certified EdTech Leader, CETL (2026)
+- ITIL 4 Foundation (2023)
 
-## 📚 Continuous Learning
+## Skills
 
-I'm strengthening my programming fundamentals through [Boot.dev](https://boot.dev) while building practical projects. My current interests include:
-- Automation and scripting with Python and PowerShell
-- AI-assisted development and workflow automation
-- Container orchestration and self-hosted infrastructure
-- Building tools that solve real, everyday IT problems
+| Area | Tools and experience |
+|---|---|
+| **Identity and access** | Okta (OIDC SSO, custom domain, MCP server), Entra ID (Conditional Access, MFA, SSPR), Active Directory, Group Policy, Google Workspace SSO |
+| **Endpoint management** | Intune, SCCM/MECM, Mosyle, WSUS, Win32 app packaging, BitLocker, FileVault, across Windows, macOS, iOS/iPadOS, and ChromeOS |
+| **Cloud and email** | Google Workspace, Microsoft 365, Exchange, tenant-to-tenant migrations, SPF/DKIM/DMARC |
+| **Security** | Phishing and account compromise response, email authentication, staff security training |
+| **Servers and recovery** | Windows Server, Linux, Hyper-V, Citrix, Remote Desktop Services, Veeam, ShadowProtect, disaster recovery |
+| **Networking** | Extreme Networks, UniFi, MikroTik, VLANs, site-to-site VPN, DNS, DHCP |
+| **Automation** | PowerShell, Python, Bash, GAM7, Microsoft Graph, Claude Code |
+| **Containers and monitoring** | Docker, Unraid, NGINX Proxy Manager, Prometheus, Grafana, Alertmanager, GitHub Actions |
 
-## 🔨 Featured Projects
+## Projects
 
-### 🖥️ **GAM Admin Tool** (Python)
-GUI-based application that wraps Google Apps Manager (GAM) to streamline Google Workspace administration, automating multi-step command workflows and enabling non-technical staff to run common admin tasks.
+### [GAM Admin Tool](https://github.com/dlashock/GAM_CLI_Tool)
 
-### 🏠 **Home Lab Infrastructure**
-Home lab running 29+ containerized services on Dell PowerEdge hardware, with monitoring (Prometheus/Grafana) and automation for reliability.
+A Python desktop app that puts a graphical interface on GAM7, the command-line tool for Google Workspace administration. It handles users, groups, email settings, calendars, and reports, for one account or in bulk from a CSV, with progress tracking and error logging.
 
-### 🎮 **Pokédex CLI** (Go)
-Interactive command-line application featuring intelligent caching, concurrent operations, and clean architecture patterns. Integrates with PokéAPI for real-time data.
+### Okta single sign-on for self-hosted apps
 
-### 🤖 **AI Code Assistant** (Python)
-Gemini-powered development assistant with sandboxed code execution, file management, and intelligent code analysis capabilities.
+My own Okta org on a custom domain, with OpenID Connect sign-in for my Unraid server dashboard and Audiobookshelf. I also run Okta's official MCP server with API scopes limited to least privilege, so an AI assistant can look up users, account status, and configured apps.
 
-### 🕸️ **Static Site Generator** (Python)
-Markdown-to-HTML converter with full CommonMark support, creating complete static websites from markdown content.
+### [Claude Code container](https://github.com/dlashock/claude-code-box)
 
-## 🎯 Current Focus
+A small Docker image that runs Claude Code on my home server. GitHub Actions rebuilds it every week and publishes it to GitHub Container Registry, and Dependabot tracks base image and action updates.
 
-- Leading IT operations and infrastructure projects end to end
-- Automating identity, provisioning, and endpoint workflows
-- Building practical tools that solve real IT problems
-- Growing my programming fundamentals through hands-on projects
+### Home lab
 
-## 📈 GitHub Activity
+30+ containers on Unraid behind an NGINX reverse proxy with TLS. Prometheus, Grafana, and Alertmanager cover monitoring, with alerts by email and SMS. Pi-hole filters DNS for the network, and a self-hosted UniFi OS Server manages the wireless.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dlashock&show_icons=true&theme=dark" alt="GitHub Stats" />
-</p>
+### Programming projects
 
-## 🤝 Let's Connect
+- [Pokedex](https://github.com/dlashock/Pokedex): Go command-line app that uses the PokéAPI, with a thread-safe cache and unit tests
+- [AI-Agent](https://github.com/dlashock/AI-Agent): Python coding agent built on Gemini that reads, writes, and runs files inside one working directory
+- [Static_Site_Generator](https://github.com/dlashock/Static_Site_Generator): Python tool that converts Markdown to HTML pages, with unit tests
+- [Maze_Solver](https://github.com/dlashock/Maze_Solver): Python app that draws a random maze and solves it with depth-first search
 
-Always interested in collaborating on interesting projects or discussing IT systems, automation, and identity management!
+## Automation at work
 
----
+Most of my scripting is for Google Workspace, Active Directory, and Intune: bulk password resets, license groups, scheduled offboarding, and archiving files for people who have left. Scripts that change accounts have a dry-run mode and write logs.
 
-*"The best way to learn is by building real things that solve real problems."*
+I use AI tools for much of the code. I decide what the script needs to do, read through the result, and test it before it runs on real accounts.

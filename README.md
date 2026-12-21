@@ -31,6 +31,10 @@ At home I run 30+ containers on a Dell PowerEdge server, and I use my own Okta o
 
 A Python desktop app that puts a graphical interface on GAM7, the command-line tool for Google Workspace administration. It handles users, groups, email settings, calendars, and reports, for one account or in bulk from a CSV, with progress tracking and error logging.
 
+### [Get-DeviceLogons](https://github.com/dlashock/intune-device-logons)
+
+A PowerShell tool that uses Microsoft Graph to show who has signed in to an Intune-managed device, or which devices a person has used recently. It's read-only and works in any tenant with Intune-managed Windows devices.
+
 ### Okta single sign-on for self-hosted apps
 
 My own Okta org on a custom domain, with OpenID Connect sign-in for my Unraid server dashboard and Audiobookshelf. I also run Okta's official MCP server with API scopes limited to least privilege, so an AI assistant can look up users, account status, and configured apps.
